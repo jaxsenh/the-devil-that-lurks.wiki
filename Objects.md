@@ -1,3 +1,5 @@
+This is a general overview into how all the objects in the game work. It covers what variables objects have and a few functions if the object's functionality is fully implemented.
+
 # Client
 ## Level
 Defined in `level/level.py`. All Levels inherit from this class.
@@ -56,6 +58,17 @@ Defined in `objects/entry.py`. Creates a DirectEntry but sets up a few things so
 
 ## Alert
 Defined in `objects/alert.py`. Creates a stylized OK Dialog. Uses codes from `communication/codes.py` and checks for the corresponding localization in `localization/__.py` where __ is the language.
+
+### Variables
+| Variable Name | Type | What it Contains |
+|---|---|---|
+| bg_frame | DirectFrame | A clear frame that blankets over the entire screen to capture mouse clicks and make sure the player doesn't click through the alert |
+| frame | DirectFrame | The visible frame |
+| text | OnscreenText | The text to display (Typically, the Error) |
+| button | DirectButton | The button to close the prompt |
+
+### Functions
+`destroy()` - Destroys the Alert & ensures no Garbage.
 
 # Server
 
